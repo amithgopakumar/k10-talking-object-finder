@@ -75,9 +75,19 @@ Tall objects have a higher centre than flat ones, so they may read farther than 
 
 ## Model training
 
-The model is an Edge Impulse object detection project: 160 x 160 RGB input (squash), FOMO MobileNetV2 0.35, learning rate 0.001, trained on GPU. Objects: book, bottle, cup, glasses, phone, plate, remote, spoon.
+The model is an Edge Impulse object detection project: 160 x 160 RGB input (squash), FOMO MobileNetV2 0.35, 100 training cycles, learning rate 0.0001, trained on GPU. Objects: book, bottle, cup, glasses, phone, plate, remote, spoon.
 
 ![Results](images/results.png)
+
+Screenshots from the Edge Impulse project:
+
+![Model testing](images/ei_model_testing.png)
+
+*Model testing on the 1,394 test photos, float32 model: precision 0.47, recall 0.23, F1 0.31. "Accuracy" here counts a photo as right only when every object in it is found, so it is low (14.85%).*
+
+![Confusion matrix](images/ei_confusion_matrix.png)
+
+*Validation set, int8 model (the version that runs on the K10), default threshold: most objects are missed and counted as background. The bottom row is the F1 score per object.*
 
 **What the rounds showed**
 
@@ -147,7 +157,7 @@ Before anyone relies on it: try each object 20 times in new places and count cor
 
 ```
 k10_object_speaker.ino   Arduino sketch for the K10
-images/                  Cover, wiring diagram, results, code screenshot
+images/                  Cover, wiring diagram, results, Edge Impulse screenshots, code screenshot
 model/                   Scripts that build the Edge Impulse training data
 sounds/README.md         Voice clips to record for the TF card
 ```
