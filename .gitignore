@@ -1,0 +1,19 @@
+# Photos, downloads and tools (rebuilt by the scripts in model/)
+model/coco/
+model/openimages/
+model/dataset/
+model/dataset_oi/
+model/dataset_more/
+model/dataset_close/
+model/tools/
+model/*.log
+__pycache__/
+
+# Voice clips: record your own (see sounds/README.md)
+sounds/*.wav
+
+# Old COCO photo collage and personal publishing notes
+images/training_data.png
+publish.md
+
+.DS_Store
