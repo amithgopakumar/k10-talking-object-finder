@@ -58,7 +58,7 @@ No custom PCB is needed: everything is a ready-made board joined with plug-in ca
 
 | Setting | Default | Notes |
 |---|---|---|
-| `MIN_SCORE` | 0.70 | Lowest score that counts as a detection. The current model is cautious: on the test photos it did best at 0.2 to 0.3. Tune this on the K10 until wrong names are rare. |
+| `MIN_SCORE` | 0.30 | Lowest score that counts as a detection. The current model is cautious: on the test photos it did best at 0.2 to 0.3. Expect wrong names at this level; raise it on the K10 until they are rare. Keep the threshold in Edge Impulse (Model testing, Set thresholds) at or below this value, or weaker detections may never reach the sketch. It is 0.2 in this project. |
 | `LOOKS`, `VOTES_NEEDED` | 5, 3 | Frames per press, and how many must agree |
 | `FIXED_STAND` | `true` | `false` for handheld use with the ultrasonic sensor |
 | `NEAR_Y`, `FAR_Y` | 160, 80 | Placeholders until you calibrate (below) |

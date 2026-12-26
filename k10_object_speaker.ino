@@ -16,7 +16,7 @@ DFRobot_URM09 ranger;
 const int   MAX_DETECTIONS = 10;
 const int   LOOKS          = 5;     // frames checked per button press
 const int   VOTES_NEEDED   = 3;     // same object in this many frames
-const float MIN_SCORE      = 0.70;  // raise if it names things wrongly
+const float MIN_SCORE      = 0.30;  // raise if it names things wrongly
 const int   FRAME_WIDTH    = 240;   // check against serial x values
 const int   CLIP_GAP_MS    = 1800;  // longer than the clips that are chained
 
