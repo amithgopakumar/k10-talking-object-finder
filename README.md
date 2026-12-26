@@ -75,7 +75,7 @@ Tall objects have a higher centre than flat ones, so they may read farther than 
 
 ## Model training
 
-The model is an Edge Impulse object detection project: 160 x 160 RGB input (squash), FOMO MobileNetV2 0.35, 100 training cycles, learning rate 0.0001, trained on GPU. Objects: book, bottle, cup, glasses, phone, plate, remote, spoon.
+The model is an Edge Impulse object detection project: 160 x 160 RGB input (squash), FOMO MobileNetV2 0.35, 80 training cycles, learning rate 0.001, trained on GPU. Objects: book, bottle, cup, glasses, phone, plate, remote, spoon.
 
 ![Results](images/results.png)
 
